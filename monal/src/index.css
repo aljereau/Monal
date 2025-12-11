@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "SF Pro Text", -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+  --font-display: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+
+  --color-dutch-white: #F7E5C1;
+  --color-ecru: #B7A85C;
+  --color-gunmetal: #1C393F;
+  --color-off-white: #FAF6F0;
+  --color-soft-black: #1A1A1A;
+
+  /* Phase Colors */
+  --color-warm-clay: #C78D75;
+  --color-sage-sprout: #8AA899;
+  --color-radiant-coral: #D68C8C;
+  --color-dusty-slate: #6B7F82;
+
+  --radius-2xl: 20px;
+  --radius-3xl: 24px;
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  /* Enhanced Glassmorphism - The 'Mōnal' Look */
+  .glass {
+    @apply bg-white/40 backdrop-blur-xl border border-white/50 shadow-lg shadow-gunmetal/5;
+  }
+
+  .glass-dark {
+    @apply bg-gunmetal/80 backdrop-blur-xl border border-white/10 shadow-xl;
+  }
+
+  .glass-card {
+    @apply bg-white/30 backdrop-blur-2xl border border-white/40 shadow-xl shadow-gunmetal/5 relative overflow-hidden transition-all duration-300;
+  }
+
+  .glass-card:active {
+    @apply scale-[0.98] bg-white/40;
+  }
+}
